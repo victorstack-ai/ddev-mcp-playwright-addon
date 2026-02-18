@@ -1,0 +1,15 @@
+name: mcp-playwright
+repository: victorstack-ai/ddev-mcp-playwright-addon
+version: 0.1.0
+ddev_version_constraint: ">= v1.23.0"
+project_files:
+  - docker-compose.mcp-playwright.yaml
+  - commands/host/mcp-pw-test
+  - commands/host/mcp-pw-smoke
+  - mcp-playwright/package.json
+  - mcp-playwright/package-lock.json
+  - mcp-playwright/playwright.config.js
+  - mcp-playwright/tests/mcp-health.spec.js
+  - mcp-playwright/lib/target-url.js
+  - mcp-playwright/lib/target-url.test.js
+

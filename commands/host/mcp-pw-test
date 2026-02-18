@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+
+set -eu -o pipefail
+
+if ! ddev describe >/dev/null 2>&1; then
+  echo "Run this command inside a DDEV project."
+  exit 1
+fi
+
+ARGS="$*"
+ddev exec -s mcp-playwright "cd /var/www/html/.ddev/mcp-playwright && npm ci --silent && npx playwright test ${ARGS}"
